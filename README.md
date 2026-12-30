@@ -66,4 +66,4 @@ dotnet test
 
 These implementations are intentionally small. Their purpose is to illustrate architectural decisions and trade-offs rather than provide a production-ready order management system.
 
-The examples accompany my article, *Clean Architecture in .NET: When Does It Make Sense?*
+The examples accompany my article, *Clean Architecture in .NET: When does it make sense?*
